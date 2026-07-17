@@ -1,12 +1,9 @@
-# Analysis Dok
+# Agreement Analyzer
 
-Algorithmic Trading with Python Machine Learning Strategies
+Инструмент для анализа пользовательских соглашений.
 
-## Files:
-- analyzer.py - main analyzer
-- test_analyzer.py - tests
+## Запуск
+python3 analyzer.py -t test_agreement.txt
 
-## Run:
-```bash
-python3 analyzer.py
-python3 -m pytest -v
+## API
+python3 -m uvicorn App:app --reload
